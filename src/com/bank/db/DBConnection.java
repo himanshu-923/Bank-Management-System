@@ -12,7 +12,7 @@ public class DBConnection {
     // Database credentials
     private static final String URL = "jdbc:mysql://localhost:3306/bank_db";
     private static final String USER = "root";
-    private static final String PASSWORD = "Himanshu";
+    private static final String PASSWORD = "Password";
 
     // Load JDBC Driver in static block
     static {
